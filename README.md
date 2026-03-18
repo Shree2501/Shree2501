@@ -6,10 +6,6 @@ Engineering Student
 
 I’m a passionate engineering student who loves turning ideas into working prototypes.
 
-Currently exploring how to work with data as a Data Scientist.
-
-I have keen interest in web development and AIML.
-
 # 💫 About Me:
 ## 🔭 I’m currently working on
 Data Analysis & EDA projects with real datasets (Netflix, Amazon Prime, etc.)<br>Real-time Frontend Projects<br>Hackathon-ready projects with high impact & simple tech stacks
